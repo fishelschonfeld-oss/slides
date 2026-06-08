@@ -1,0 +1,1 @@
+worker: python3 slide_bot.py
